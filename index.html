@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GMI — remédios em dia</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="page">
+
+<header class="head">
+<div class="mark">
+<svg viewBox="0 0 28 28">
+<rect x="3" y="3" width="22" height="22" rx="11" fill="#E7EFE5"/>
+<path d="M9 14a5 5 0 0 1 5-5h0a5 5 0 0 1 5 5v0a5 5 0 0 1-5 5h0a5 5 0 0 1-5-5Z" fill="none" stroke="#4F7A5E" stroke-width="1.7"/>
+<path d="M14 9v10" stroke="#4F7A5E" stroke-width="1.7"/>
+</svg>
+</div>
+
+<div>
+<h1>GMI</h1>
+<p class="tagline">Remédios em dia, sem complicação</p>
+</div>
+</header>
+
+<section class="summary">
+<p><strong id="qtd-total">0</strong> remédio(s)</p>
+<span class="dot">•</span>
+<p><strong id="qtd-tomados">0</strong> tomado(s) hoje</p>
+</section>
+
+<section class="card">
+<h2>Adicionar lembrete</h2>
+
+<form id="form-lembrete">
+
+<div class="row">
+<div class="field">
+<label for="paciente">Nome do idoso</label>
+<input id="paciente" type="text" required>
+</div>
+
+<div class="field">
+<label for="remedio">Remédio</label>
+<input id="remedio" type="text" required>
+</div>
+</div>
+
+<div class="row">
+
+<div class="field">
+<label for="horario">Horário</label>
+<input id="horario" type="time" required>
+</div>
+
+<div class="field">
+<label for="dose">Dose</label>
+<input id="dose" type="text" required>
+</div>
+
+</div>
+
+<button class="btn-add" type="submit">
+Adicionar lembrete
+</button>
+
+</form>
+</section>
+
+<section class="card">
+
+<h2>Horários do dia</h2>
+
+<ul id="lista-lembretes" class="lista"></ul>
+
+<p id="vazio" class="vazio">
+Nenhum lembrete ainda. Adicione o primeiro remédio acima.
+</p>
+
+</section>
+
+<section class="card">
+    <h2>Consumo semanal</h2>
+    <canvas id="graficoConsumo"></canvas>
+</section>
+
+<footer class="rodape">
+Os dados ficam salvos apenas neste navegador.
+</footer>
+
+</main>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</body>
+</html>
